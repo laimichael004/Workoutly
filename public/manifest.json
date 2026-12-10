@@ -1,0 +1,3 @@
+{
+  "name":"Workout & Activity Tracker","short_name":"Workoutly","start_url":"/","display":"standalone","background_color":"#f4f1eb","theme_color":"#f4f1eb","description":"A calm, local-first workout journal.","icons":[{"src":"/apple-touch-icon.png","sizes":"180x180","type":"image/png","purpose":"any"},{"src":"/apple-touch-icon.svg","sizes":"180x180","type":"image/svg+xml","purpose":"maskable"}]
+}
